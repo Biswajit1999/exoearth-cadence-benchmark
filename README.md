@@ -74,6 +74,10 @@ non-radiometric boundary is documented in
 
 [Open the cadence validation and download its table](https://biswajit1999.github.io/exoearth-cadence-benchmark/#cadence-evidence). The three thinning schedules retain 7, 5, and 4 frames. Their errors refer to held-out preview RGB values from the display-processed sequence.
 
+## Holdout baseline comparison
+
+In the [11-frame holdout audit](docs/EPIC_PREVIEW_HOLDOUT.md), time-weighted linear interpolation has lower RMSE than previous-frame persistence and the training mean in all three display RGB channels. [Full residual ledger](research/epic-preview-holdout.json). This is offline preview reconstruction, not calibrated photometry.
+
 ## Reproduce and verify
 
 ```bash
