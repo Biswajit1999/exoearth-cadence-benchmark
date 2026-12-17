@@ -189,3 +189,9 @@ python scripts/render_evidence_page.py
 python scripts/profile_evidence_tables.py
 python scripts/render_table_profiles.py
 ```
+
+## Literature comparison: what Earth proxy photometry can measure (2026-12-17)
+
+*Earth Observations from DSCOVR EPIC Instrument* (2018), [BAMS DOI 10.1175/BAMS-D-17-0223.1](https://doi.org/10.1175/BAMS-D-17-0223.1), describes the ten narrowband instrument and geometric/calibration issues including sequential wavelength acquisition. *Earth as a Proxy Exoplanet: Simulating DSCOVR/EPIC Observations Using the Earth Spectrum Simulator* (2022), [AJ DOI 10.3847/1538-3881/ac5e2e](https://doi.org/10.3847/1538-3881/ac5e2e), compares radiative-transfer simulations against actual EPIC measurements. These motivate a future comparison using calibrated Level-1B disk-integrated reflectances, wavelength-specific timestamps, geometry, and multiple rotations. The 13 display JPEGs cannot reproduce those radiometric analyses; cadence aliases in the counterfactual remain simulated.
+
+Source records screened 2026-12-17; AI-assisted annotation; no new numerical result.
